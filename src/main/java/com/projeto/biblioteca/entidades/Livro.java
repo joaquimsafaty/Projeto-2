@@ -1,10 +1,11 @@
-package entidades;
+package com.projeto.biblioteca.entidades;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
+import org.antlr.v4.runtime.misc.NotNull;
 
 @Entity
 @Table(name = "livros")
@@ -15,13 +16,10 @@ import lombok.Setter;
 public class Livro {
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)
+    @NotNull
     private Integer id;
-    @Column(nullable = false)
     private String titulo;
-    @Column(nullable = false)
     private String descricao;
-    @Column(nullable = false)
     private Double preco;
-    @Column(nullable = false)
     private Integer quantidade;
 }
