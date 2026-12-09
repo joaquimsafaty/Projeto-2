@@ -1,17 +1,16 @@
-package com.kaic.biblioteca.services;
+package com.projeto.biblioteca.services;
 
-import com.kaic.biblioteca.entities.Emprestimo;
-import com.kaic.biblioteca.entities.Multa;
-import com.kaic.biblioteca.enums.StatusMulta;
-import com.kaic.biblioteca.exceptions.EmprestimoInvalidoException;
-import com.kaic.biblioteca.exceptions.MultaInvalidaException;
-import com.kaic.biblioteca.repositories.EmprestimoRepository;
-import com.kaic.biblioteca.repositories.MultaRepository;
+import com.projeto.biblioteca.entities.Emprestimo;
+import com.projeto.biblioteca.entities.Multa;
+import com.projeto.biblioteca.enums.StatusMulta;
+import com.projeto.biblioteca.exceptions.EmprestimoInvalidoException;
+import com.projeto.biblioteca.exceptions.MultaInvalidaException;
+import com.projeto.biblioteca.repositories.EmprestimoRepository;
+import com.projeto.biblioteca.repositories.MultaRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.time.LocalDate;
-import java.time.temporal.ChronoUnit;
 import java.util.List;
 
 @Service
@@ -29,15 +28,15 @@ public class MultaService {
     }
 
     public Multa buscarMultaPorId(Long id) {
-        return multaRepository.findById(id).orElseThrow(()-> new MultaInvalidaException("Multa não encontrada"));
+        return multaRepository.findById(id).orElseThrow(() -> new MultaInvalidaException("Multa não encontrada"));
     }
 
     public String removerMulta(Long id) {
-        if(!multaRepository.existsById(id)){
+        if (!multaRepository.existsById(id)) {
             throw new MultaInvalidaException("Multa não encontrada");
         }
-         multaRepository.deleteById(id);
-         return "Multa deletada com sucesso";
+        multaRepository.deleteById(id);
+        return "Multa deletada com sucesso";
     }
 
     @Transactional
@@ -65,10 +64,5 @@ public class MultaService {
     public boolean possuiPenalidadeAtiva(Long usuarioID) {
         return multaRepository.existsByEmprestimo_Usuario_IdAndDataExpiracaoAfter(usuarioID, LocalDate.now());
     }
-
-
-
-
-
 
 }

@@ -1,7 +1,8 @@
 package com.projeto.biblioteca.controllers;
 
-import com.kaic.biblioteca.entities.Bibliotecario;
-import com.kaic.biblioteca.services.BibliotecarioService;
+
+import com.projeto.biblioteca.entities.Bibliotecario;
+import com.projeto.biblioteca.services.BibliotecarioService;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;

@@ -1,8 +1,9 @@
-package com.kaic.biblioteca.services;
+package com.projeto.biblioteca.services;
 
-import com.kaic.biblioteca.entities.Usuario;
-import com.kaic.biblioteca.exceptions.UsuarioInvalidoException;
-import com.kaic.biblioteca.repositories.UsuarioRepository;
+
+import com.projeto.biblioteca.entities.Usuario;
+import com.projeto.biblioteca.exceptions.UsuarioInvalidoException;
+import com.projeto.biblioteca.repositories.UsuarioRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

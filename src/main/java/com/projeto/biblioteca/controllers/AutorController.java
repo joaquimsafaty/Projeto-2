@@ -1,6 +1,6 @@
 package com.projeto.biblioteca.controllers;
 
-import com.projeto.biblioteca.entidades.Autor;
+import com.projeto.biblioteca.entities.Autor;
 import com.projeto.biblioteca.services.AutorService;
 import org.springframework.web.bind.annotation.*;
 

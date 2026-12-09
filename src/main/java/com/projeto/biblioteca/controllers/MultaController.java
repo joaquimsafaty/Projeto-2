@@ -1,7 +1,8 @@
 package com.kaic.biblioteca.controllers;
 
-import com.kaic.biblioteca.entities.Multa;
-import com.kaic.biblioteca.services.MultaService;
+
+import com.projeto.biblioteca.entities.Multa;
+import com.projeto.biblioteca.services.MultaService;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;

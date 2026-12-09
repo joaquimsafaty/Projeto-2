@@ -1,8 +1,8 @@
 package com.projeto.biblioteca.services;
 
-import com.kaic.biblioteca.entities.Bibliotecario;
-import com.kaic.biblioteca.exceptions.BibliotecarioInvalidoException;
-import com.kaic.biblioteca.repositories.BibliotecarioRepository;
+import com.projeto.biblioteca.entities.Bibliotecario;
+import com.projeto.biblioteca.exceptions.BibliotecarioInvalidoException;
+import com.projeto.biblioteca.repositories.BibliotecarioRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

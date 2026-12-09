@@ -1,4 +1,4 @@
-package com.kaic.biblioteca.exceptions;
+package com.projeto.biblioteca.exceptions;
 
 public class UsuarioInvalidoException extends RuntimeException {
     public UsuarioInvalidoException(String message) {

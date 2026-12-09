@@ -1,19 +1,18 @@
 package com.projeto.biblioteca.services;
 
-import com.projeto.biblioteca.entidades.Autor;
+import com.projeto.biblioteca.entities.Autor;
 import com.projeto.biblioteca.exceptions.AutorInvalidoException;
 import com.projeto.biblioteca.repositories.AutorRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
-import java.util.Locale;
 
-@service
+@Service
 public class AutorService {
     private final AutorRepository autorRepository;
 
     public AutorService(AutorRepository autorRepository){
-        this.autorRepository = autorRepository
+        this.autorRepository = autorRepository;
     }
 
     public Autor cadastrarAutor(Autor autor){

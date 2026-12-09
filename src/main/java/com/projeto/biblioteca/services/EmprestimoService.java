@@ -1,11 +1,13 @@
 package com.projeto.biblioteca.services;
 
-import com.kaic.biblioteca.entities.*;
-import com.kaic.biblioteca.enums.StatusEmprestimo;
-import com.kaic.biblioteca.enums.StatusLivro;
-import com.kaic.biblioteca.enums.StatusMulta;
-import com.kaic.biblioteca.exceptions.*;
-import com.kaic.biblioteca.repositories.*;
+import com.projeto.biblioteca.entities.Bibliotecario;
+import com.projeto.biblioteca.entities.Emprestimo;
+import com.projeto.biblioteca.entities.Livros;
+import com.projeto.biblioteca.entities.Usuario;
+import com.projeto.biblioteca.enums.StatusEmprestimo;
+import com.projeto.biblioteca.enums.StatusLivro;
+import com.projeto.biblioteca.exceptions.*;
+import com.projeto.biblioteca.repositories.*;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 

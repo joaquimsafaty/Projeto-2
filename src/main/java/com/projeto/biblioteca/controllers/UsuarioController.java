@@ -1,9 +1,8 @@
 package com.kaic.biblioteca.controllers;
 
-import com.kaic.biblioteca.entities.Usuario;
-import com.kaic.biblioteca.repositories.UsuarioRepository;
-import com.kaic.biblioteca.services.UsuarioService;
-import org.springframework.beans.factory.annotation.Autowired;
+
+import com.projeto.biblioteca.entities.Usuario;
+import com.projeto.biblioteca.services.UsuarioService;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;

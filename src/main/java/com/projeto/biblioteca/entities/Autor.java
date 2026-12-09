@@ -1,4 +1,4 @@
-package com.projeto.biblioteca.entidades;
+package com.projeto.biblioteca.entities;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
@@ -14,10 +14,10 @@ import java.util.List;
 @NoArgsConstructor
 public class Autor {
     @Id
-    @GenerateValue(strategy = GenerationType.IDENTITY)
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     private String nome;
     @JsonIgnore
     @ManyToMany(mappedBy = "autores")
-    private List<Livro> livros = new ArrayList<>();
+    private List<Livros> livros = new ArrayList<>();
 }
